@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011201-AAD0-FiniteTriangleRamseyWitnessesForInfinitePalettes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "db325867e4a5439cc3bf783de57f92df27a72578df35e1142e272e5cb2f65245",
+      "source": {
+        "revision": "03360c982ac65d790e559c2de1847d01a8c66d12",
+        "path": "README.md",
+        "sha256": "4b94e81b0bdc95e4a567ace57a7bed8936e051ec44d7cd35ae14e5d68ac31e0f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Problem 638, the two displayed paragraphs beginning “Let S be a family of finite graphs” and “Is it true that for every infinite cardinal”.",
+        "prior_credit": "Paul Erdős is credited with the question by Thomas F. Bloom. Kevin Barreto gave a complete-graph counterexample to the displayed wording. Star Fleet Math separately formalized a counterexample using the family of finite graphs containing a triangle."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $S$ be a family of finite simple graphs. Suppose that for every positive integer $n$, some $G_n\\in S$ has a monochromatic triangle in every edge colouring with a palette of size $n$. Is it true that for every infinite cardinal $\\kappa$ there is a simple graph $G$ such that every finite subgraph of $G$ belongs to $S$ and every edge colouring of $G$ with a palette of size $\\kappa$ has a monochromatic triangle?",
+          "title": "Do finite triangle Ramsey witnesses extend to arbitrary infinite palettes? (Erdős Problem 638)",
+          "value": "Fixes the quantifiers in the displayed question and makes the unrestricted family of finite graphs explicit."
+        },
+        "zh": {
+          "statement": "设 $S$ 是一个有限简单图族。假设对每个正整数 $n$，都有某个 $G_n\\in S$，使得用大小为 $n$ 的色集给它的边染色时，任何染色都含有单色三角形。是否对每个无限基数 $\\kappa$，都存在简单图 $G$，使得 $G$ 的每个有限子图都属于 $S$，且用大小为 $\\kappa$ 的色集给 $G$ 的边染色时，任何染色都含有单色三角形？",
+          "title": "有限色强制单色三角形能否推广到任意无限色集（Erdős 第 638 题）",
+          "value": "固定题面中的量词，并明确有限图族的取值范围。"
+        }
+      }
+    }
+  }
 }
